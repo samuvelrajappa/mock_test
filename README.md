@@ -68,7 +68,7 @@ python-programming-assessment/
 
 ## Requirements
 
-- Python 3.x
+- Python 3
 
 ---
 
