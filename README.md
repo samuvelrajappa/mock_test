@@ -13,7 +13,7 @@ python-programming-assessment/
 │
 ├── README.md
 ├── problems/
-│   └── Technical_Evaluation_Question_Paper.pdf
+│   └── problems/QUESTION_PAPER.md
 │
 └── solutions/
     ├── problem_01.py
@@ -77,13 +77,13 @@ python-programming-assessment/
 Clone the repository:
 
 ```bash
-git clone https://github.com/<your-username>/<repository-name>.git
+git clone https://github.com/samuvelrajappa/mock_test.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd <repository-name>
+cd mock_test
 ```
 
 Run any solution:
@@ -125,7 +125,7 @@ python3 solutions/problem_01.py
 
 **Samuvel Rajappa J**
 
-Assistant Professor – CSBS
+Assistant Professor | Programmer | Mentor – School of Programming Excellence
 
 KGiSL Institute of Technology
 
