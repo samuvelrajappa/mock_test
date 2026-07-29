@@ -9,7 +9,7 @@ The repository is intended to demonstrate clean coding practices, problem-solvin
 ## Repository Structure
 
 ```
-python-programming-assessment/
+mock_test1/
 │
 ├── README.md
 ├── problems/
