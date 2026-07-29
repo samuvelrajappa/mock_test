@@ -77,7 +77,7 @@ mock_test1/
 Clone the repository:
 
 ```bash
-git clone https://github.com/samuvelrajappa/mock_test.git
+git clone https://github.com/samuvelrajappa/mock_test1.git
 ```
 
 Navigate to the project directory:
@@ -105,7 +105,7 @@ python3 solutions/problem_01.py
 - Each Python file contains the solution for one programming problem.
 - Programs are developed for console execution.
 - Inputs are taken from the user at runtime.
-- The original question paper is available in the `problems/` directory for reference.
+- The original question paper is available in the `QUESTION_PAPER.md/` directory for reference.
 
 ---
 
