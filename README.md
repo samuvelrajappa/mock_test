@@ -1,4 +1,10 @@
-# Python Technical Evaluation Solutions
+# Python Technical Evaluation - Mock Test 1
+
+![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+![Status](https://img.shields.io/badge/Status-Completed-success.svg)
+![Python](https://img.shields.io/badge/Python-3.13-blue?style=for-the-badge&logo=python&logoColor=white)
+
 
 This repository contains my solutions to a Python Technical Evaluation consisting of 11 programming problems. The solutions were implemented using Python and focus on fundamental programming concepts, logical reasoning, conditional statements, loops, arrays, functions, and basic algorithmic problem-solving.
 
@@ -100,6 +106,18 @@ python3 solutions/problem_01.py
 
 ---
 
+# Repository
+
+GitHub Repository
+
+<p align="left">
+<a href="https://github.com/samuvelrajappa/mock_test1" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" width="45"/>
+</a>
+</p>
+
+---
+
 ## Notes
 
 - Each Python file contains the solution for one programming problem.
@@ -129,6 +147,25 @@ Assistant Professor | Programmer | Mentor – School of Programming Excellence
 
 KGiSL Institute of Technology
 
-GitHub: https://github.com/samuvelrajappa
+### Connect with Me
 
-LinkedIn: https://www.linkedin.com/in/samuvel-rajappa/
+<p align="left">
+<a href="https://github.com/samuvelrajappa" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" width="45"/>
+</a>
+
+<a href="https://www.linkedin.com/in/samuvel-rajappa/" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
+</a>
+</p>
+---
+
+## License
+
+This project is licensed under the **MIT License**.
+
+See the **LICENSE** file for more information.
+
+---
+
+⭐ If you found this repository useful, consider giving it a **Star** to support the project.
