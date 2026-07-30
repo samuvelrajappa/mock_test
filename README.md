@@ -158,6 +158,7 @@ KGiSL Institute of Technology
 <img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
 </a>
 </p>
+
 ---
 
 ## License
